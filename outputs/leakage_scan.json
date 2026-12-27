@@ -1,0 +1,11 @@
+{
+  "city": 0.5179917663802182,
+  "plan_id": 0.6471388685308586,
+  "contract": 0.3391110158077862,
+  "tenure_months": 0.36110282918690434,
+  "monthly_charges_inr": 0.6834462530861387,
+  "support_calls_30d": 0.6635532343321089,
+  "autopay": NaN,
+  "cancellation_reason": 1.0,
+  "retention_offer_declined": 0.9232911860906756
+}

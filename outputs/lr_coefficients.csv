@@ -1,0 +1,9 @@
+feature,coefficient,sign
+city,0.0699,positive
+plan_id,-0.0072,negative
+contract,-0.7435,negative
+tenure_months,-0.0276,negative
+monthly_charges_inr,0.0029,positive
+support_calls_30d,0.5799,positive
+autopay,-0.773,negative
+intercept,-3.4439,

@@ -1,0 +1,7 @@
+table,expected,actual,match
+subscribers,2388,2388,True
+plans,8,8,True
+agents,30,30,True
+tickets,3568,3568,True
+monthly_usage,14328,14328,True
+foreign_keys,0,0,True

@@ -1,0 +1,4 @@
+sample_type,n,sample_mean,sample_std
+SRS,400,29.72,16.05
+Stratified,400,22.19,16.1
+Convenience,400,29.84,16.46

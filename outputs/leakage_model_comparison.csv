@@ -1,0 +1,3 @@
+model,auc,feature_count
+Logistic Regression (clean),0.5521,7
+Logistic Regression (leaky),1.0,9

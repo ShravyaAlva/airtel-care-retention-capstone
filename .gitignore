@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.env
+
+# Database (binary - built by build_db.py)
+data/care.db
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment & Secrets
+.env
+__pycache__/
+*.pyc
+*.pyo
+
+# Database (binary - built by build_db.py)
+data/care.db
+*.log
+.venv/
+.pytest_cache/
+final_audit_report.md
+memory/
+readthis-whoprojectinvs/

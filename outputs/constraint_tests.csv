@@ -1,0 +1,7 @@
+test,raised,message
+fk_unknown_plan,True,"FOREIGN KEY constraint failed: plan_id P99 does not exist"
+pk_duplicate,True,"UNIQUE constraint failed: subscriber_id S0001 already exists"
+unique_phone,True,"UNIQUE constraint failed: phone 9035440185 already exists"
+not_null_name,True,"NOT NULL constraint failed: name cannot be NULL"
+fk_unknown_subscriber,True,"FOREIGN KEY constraint failed: subscriber_id S9999 does not exist"
+defaults,False,country=India;support_calls_30d=0

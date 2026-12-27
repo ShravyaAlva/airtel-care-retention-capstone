@@ -1,0 +1,7 @@
+test,sql_rows,pandas_rows,match
+plan_counts,7,7,True
+avg_charges_by_contract,3,3,True
+total_data_usage,2388,2388,True
+ticket_resolution_by_priority,3,3,True
+retention_acceptance_rate,7,7,True
+churned_subscribers,331,331,True

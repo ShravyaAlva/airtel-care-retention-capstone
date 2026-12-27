@@ -1,0 +1,4 @@
+strategy,accuracy
+No correction,0.864
+class_weight=balanced,0.7176
+SMOTE,0.7197

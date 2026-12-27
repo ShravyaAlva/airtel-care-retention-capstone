@@ -1,0 +1,6 @@
+scenario,type_i_rate,power
+Type I error (α=0.05),0.044,
+Power (true mean diff = 2),,0.103
+Power (true mean diff = 4),,0.262
+Power (true mean diff = 6),,0.508
+Power (true mean diff = 8),,0.742

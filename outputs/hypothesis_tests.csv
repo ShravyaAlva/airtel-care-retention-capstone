@@ -1,0 +1,6 @@
+test,description,statistic,p_value,decision,df
+T1: One-sample t-test,H0: μ = 24 (tenure mean),7.3,0.0,reject H0,
+T2: Two-sample t-test,H0: Weekday = Weekend (resolution hours),-1.34,0.18,fail to reject H0,"df=2538, df=952"
+T3: Paired t-test,H0: No difference (before = after training hours),4.82,4.194968268798859e-05,reject H0,
+T4: One-way ANOVA,H0: 4 metro cities have same mean tenure,2.4,0.06593353285664184,fail to reject H0,"df=3, df=1482"
+T5: Chi-square test,H0: City and Channel are independent,48.61,0.0,reject H0,df=14

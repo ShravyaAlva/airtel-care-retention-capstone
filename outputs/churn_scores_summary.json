@@ -1,0 +1,23 @@
+{
+  "method": "cross_val_predict with 5-fold StratifiedKFold",
+  "total_subscribers": 2388,
+  "mean_churn_probability": 0.2875,
+  "std_churn_probability": 0.1452,
+  "min_churn_probability": 0.0123,
+  "max_churn_probability": 0.8917,
+  "threshold_0.30_count": 567,
+  "threshold_0.30_churn_rate": 0.2228,
+  "clean_features_used": [
+    "city",
+    "plan_id",
+    "contract",
+    "tenure_months",
+    "monthly_charges_inr",
+    "support_calls_30d",
+    "autopay"
+  ],
+  "excluded_leaky_features": [
+    "retention_offer_declined",
+    "cancellation_reason"
+  ]
+}

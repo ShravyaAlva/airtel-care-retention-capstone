@@ -1,0 +1,9 @@
+plan_id,plan_name,line,subscriber_count,avg_monthly_charges,min_monthly_charges,max_monthly_charges,churn_rate_pct,avg_tenure_months
+P01,Mobile Prepaid 299,mobile,539,360.5,299.0,449.0,6.49,30.04
+P02,Mobile Prepaid 479,mobile,464,539.67,479.0,629.0,9.7,29.84
+P03,Mobile Postpaid 599,mobile,396,660.87,599.0,749.0,14.14,29.71
+P04,Mobile Postpaid 999,mobile,190,1060.58,999.0,1149.0,24.21,29.55
+P05,Fibre 499,broadband,371,564.63,499.0,649.0,8.36,29.84
+P06,Fibre 799,broadband,263,858.89,799.0,949.0,20.91,30.37
+P07,Fibre 1199,broadband,165,1254.15,1199.0,1349.0,38.18,29.32
+P08,Legacy Fibre 399,broadband,0,,,,0.0,
